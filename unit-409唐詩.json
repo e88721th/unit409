@@ -1,0 +1,1082 @@
+[
+  {
+    "id": 1,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列何者是「唐詩」的別稱？",
+    "options": ["近體詩", "現代詩", "古體詩", "新詩"],
+    "answer": 0,
+    "explanation": "唐詩又稱近體詩、今體詩。"
+  },
+  {
+    "id": 2,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "「中國四大韻文」是指下列哪一組？",
+    "options": ["漢詩、唐賦、宋曲、元詞", "漢賦、唐詩、宋詞、元曲", "漢詞、唐賦、宋詩、元曲", "漢曲、唐詞、宋詩、元賦"],
+    "answer": 1,
+    "explanation": "中國四大韻文為漢賦、唐詩、宋詞、元曲。"
+  },
+  {
+    "id": 3,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "唐詩的起源與全盛時期，下列敘述何者正確？",
+    "options": ["孕育於漢代，全盛於唐朝", "孕育於六朝，全盛於唐朝", "孕育於六朝，全盛於宋代", "孕育於唐代，全盛於宋代"],
+    "answer": 1,
+    "explanation": "唐詩孕育於六朝，全盛於唐朝。"
+  },
+  {
+    "id": 4,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "一首「絕句」共有幾句？",
+    "options": ["2句", "4句", "6句", "8句"],
+    "answer": 1,
+    "explanation": "絕句每首四句。"
+  },
+  {
+    "id": 5,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "一首「律詩」共有幾句？",
+    "options": ["2句", "4句", "6句", "8句"],
+    "answer": 3,
+    "explanation": "律詩每首八句。"
+  },
+  {
+    "id": 6,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "一首「五言絕句」共有多少字？",
+    "options": ["20字", "28字", "40字", "56字"],
+    "answer": 0,
+    "explanation": "五言絕句為5×4=20字。"
+  },
+  {
+    "id": 7,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "一首「七言絕句」共有多少字？",
+    "options": ["20字", "28字", "40字", "56字"],
+    "answer": 1,
+    "explanation": "七言絕句為7×4=28字。"
+  },
+  {
+    "id": 8,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "一首「五言律詩」共有多少字？",
+    "options": ["20字", "28字", "40字", "56字"],
+    "answer": 2,
+    "explanation": "五言律詩為5×8=40字。"
+  },
+  {
+    "id": 9,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "一首「七言律詩」共有多少字？",
+    "options": ["20字", "28字", "40字", "56字"],
+    "answer": 3,
+    "explanation": "七言律詩為7×8=56字。"
+  },
+  {
+    "id": 10,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "關於「絕句」的押韻規則，下列敘述何者正確？",
+    "options": ["第一句一定不可押韻", "第二、四句一定要押韻", "第三句一定要押韻", "第四句不可押韻"],
+    "answer": 1,
+    "explanation": "絕句偶數句要押韻，即第2、4句要押韻。"
+  },
+  {
+    "id": 11,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "「絕句」的哪一句絕對不能押韻？",
+    "options": ["第一句", "第二句", "第三句", "第四句"],
+    "answer": 2,
+    "explanation": "絕句第三句絕對不可押韻。"
+  },
+  {
+    "id": 12,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "關於「律詩」的押韻規則，下列敘述何者正確？",
+    "options": ["第2、4、6、8句要押韻", "第1、3、5、7句要押韻", "只有第2、4句要押韻", "第3、5、7句要押韻"],
+    "answer": 0,
+    "explanation": "律詩偶數句要押韻，即第2、4、6、8句要押韻。"
+  },
+  {
+    "id": 13,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "關於唐詩的押韻，下列敘述何者錯誤？",
+    "options": ["一韻到底，不可換韻", "第一句可以押韻，也可以不押韻", "律詩第3、5、7句不可押韻", "絕句第三句可以押韻"],
+    "answer": 3,
+    "explanation": "絕句第三句絕對不可押韻。"
+  },
+  {
+    "id": 14,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "「律詩」的哪兩聯一定要對仗？",
+    "options": ["首聯、尾聯", "頷聯、頸聯", "首聯、頷聯", "頸聯、尾聯"],
+    "answer": 1,
+    "explanation": "律詩的二聯（頷聯）、三聯（頸聯）要對仗。"
+  },
+  {
+    "id": 15,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "關於「絕句」的對仗規則，下列敘述何者正確？",
+    "options": ["一定要對仗", "可對仗，也可不對仗", "第一、二句一定要對仗", "第三、四句一定要對仗"],
+    "answer": 1,
+    "explanation": "絕句可對仗，也可不對仗，沒有限制。"
+  },
+  {
+    "id": 16,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列關於「對仗」條件的敘述，何者錯誤？",
+    "options": ["上下兩句字數相同", "上下兩句詞性相同", "上下兩句平仄相反", "上下兩句必須押韻"],
+    "answer": 3,
+    "explanation": "對仗的條件是字數相同、詞性相同、平仄相反，不要求押韻。"
+  },
+  {
+    "id": 17,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "古音四聲中，屬於「平聲」的是哪一聲？",
+    "options": ["上聲", "去聲", "入聲", "平聲"],
+    "answer": 3,
+    "explanation": "古音四聲中，平聲屬「平」，上聲、去聲、入聲三聲屬「仄」。"
+  },
+  {
+    "id": 18,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "古音四聲中，下列哪一聲不屬於「仄聲」？",
+    "options": ["上聲", "去聲", "入聲", "平聲"],
+    "answer": 3,
+    "explanation": "平聲屬「平」，上聲、去聲、入聲三聲屬「仄」。"
+  },
+  {
+    "id": 19,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "國語注音中，第幾聲屬於「平聲」？",
+    "options": ["1、2聲", "2、3聲", "3、4聲", "1、4聲"],
+    "answer": 0,
+    "explanation": "國字注音1、2聲者為平聲。"
+  },
+  {
+    "id": 20,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "國語注音中，第幾聲屬於「仄聲」？",
+    "options": ["1、2聲", "2、3聲", "3、4聲", "1、4聲"],
+    "answer": 2,
+    "explanation": "國字注音3、4聲者為仄聲。"
+  },
+  {
+    "id": 21,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列各字何者是「平聲」字？",
+    "options": ["月", "日", "山", "水"],
+    "answer": 2,
+    "explanation": "「山」注音為1聲，屬平聲；月、日、水皆為仄聲。"
+  },
+  {
+    "id": 22,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列各字何者不是「平聲」字？",
+    "options": ["唐", "宋", "元", "明"],
+    "answer": 1,
+    "explanation": "「宋」注音為4聲，屬仄聲；唐、元、明皆為平聲。"
+  },
+  {
+    "id": 23,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列各字何者是「仄聲」字？",
+    "options": ["離", "愁", "別", "緒"],
+    "answer": 2,
+    "explanation": "「別」注音為2聲但為入聲字，屬仄聲；離、愁、緒為平聲。"
+  },
+  {
+    "id": 24,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列各字何者不是「仄聲」字？",
+    "options": ["三", "四", "五", "六"],
+    "answer": 0,
+    "explanation": "「三」注音為1聲，屬平聲；四、五、六皆為仄聲。"
+  },
+  {
+    "id": 25,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "一首唐詩是「平起式」或「仄起式」的判別方法，下列敘述何者正確？",
+    "options": ["看第一句的第一字", "看第一句的第二字", "看第二句的第一字", "看最後一句的最後字"],
+    "answer": 1,
+    "explanation": "第一句的第二字若為平聲，則為平起式；若為仄聲，則為仄起式。"
+  },
+  {
+    "id": 26,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "若一首唐詩第一句的第二字為「平聲」，則該詩屬於何種句式？",
+    "options": ["平起式", "仄起式", "平仄混式", "無法判斷"],
+    "answer": 0,
+    "explanation": "第一句的第二字若為平聲，則為平起式。"
+  },
+  {
+    "id": 27,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "若一首唐詩第一句的第二字為「仄聲」，則該詩屬於何種句式？",
+    "options": ["平起式", "仄起式", "平仄混式", "無法判斷"],
+    "answer": 1,
+    "explanation": "第一句的第二字若為仄聲，則為仄起式。"
+  },
+  {
+    "id": 28,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "關於「入聲」的判別，下列敘述何者正確？",
+    "options": ["國語注音1、2聲的字都是入聲", "國語注音3、4聲的字都是入聲", "國語注音的一、二聲，用閩南語讀來短促、重音者，就是入聲", "入聲字都讀4聲"],
+    "answer": 2,
+    "explanation": "國語注音的一、二聲，用閩南語讀來短促、重音者，就是入聲。"
+  },
+  {
+    "id": 29,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列關於絕句格律的敘述，何者錯誤？",
+    "options": ["每首限定二十字", "第二、四句一定要押韻", "每首詩都固定是四句", "屬於近體詩"],
+    "answer": 0,
+    "explanation": "絕句分五絕（20字）與七絕（28字），並非每首限定二十字。"
+  },
+  {
+    "id": 30,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "唐朝的近體詩分為「絕句」與「律詩」兩種，判斷兩者不同最明顯的線索是什麼？",
+    "options": ["對偶", "平仄", "押韻", "句數"],
+    "answer": 3,
+    "explanation": "絕句一首四句、律詩一首八句，句數是最明顯的區別。"
+  },
+  {
+    "id": 1,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "唐代詩人中，被後人尊稱為「詩仙」的是誰？",
+    "options": ["李白", "杜甫", "王維", "白居易"],
+    "answer": 0,
+    "explanation": "李白詩風飄逸浪漫，被後人尊稱為「詩仙」。"
+  },
+  {
+    "id": 2,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "唐代詩人中，被後人尊稱為「詩聖」的是誰？",
+    "options": ["李白", "杜甫", "王維", "孟浩然"],
+    "answer": 1,
+    "explanation": "杜甫詩風沉鬱頓挫，關懷社會，被後人尊稱為「詩聖」。"
+  },
+  {
+    "id": 3,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "唐代詩人中，被後人尊稱為「詩佛」的是誰？",
+    "options": ["李白", "杜甫", "王維", "柳宗元"],
+    "answer": 2,
+    "explanation": "王維詩中有畫、畫中有詩，且篤信佛教，被尊稱為「詩佛」。"
+  },
+  {
+    "id": 4,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "唐代詩人中，被後人尊稱為「詩魔」的是誰？",
+    "options": ["李白", "杜甫", "王維", "白居易"],
+    "answer": 3,
+    "explanation": "白居易作詩刻苦鑽研，被後人稱為「詩魔」。"
+  },
+  {
+    "id": 5,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "唐詩分期中，「初唐」屬於哪一個時期？",
+    "options": ["孕育期", "全盛期", "轉變期", "結束期"],
+    "answer": 0,
+    "explanation": "初唐為唐詩的孕育期。"
+  },
+  {
+    "id": 6,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "唐詩分期中，「盛唐」屬於哪一個時期？",
+    "options": ["孕育期", "全盛期", "轉變期", "結束期"],
+    "answer": 1,
+    "explanation": "盛唐為唐詩的全盛期。"
+  },
+  {
+    "id": 7,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "唐詩分期中，「中唐」屬於哪一個時期？",
+    "options": ["孕育期", "全盛期", "轉變期", "結束期"],
+    "answer": 2,
+    "explanation": "中唐為唐詩的轉變期。"
+  },
+  {
+    "id": 8,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "唐詩分期中，「晚唐」屬於哪一個時期？",
+    "options": ["孕育期", "全盛期", "轉變期", "結束期"],
+    "answer": 3,
+    "explanation": "晚唐為唐詩的結束期。"
+  },
+  {
+    "id": 9,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列何者是「初唐四傑」之一？",
+    "options": ["王勃", "李白", "王維", "杜甫"],
+    "answer": 0,
+    "explanation": "初唐四傑為王勃、楊炯、盧照鄰、駱賓王。"
+  },
+  {
+    "id": 10,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列何者是「初唐四傑」之一？",
+    "options": ["白居易", "駱賓王", "孟郊", "李賀"],
+    "answer": 1,
+    "explanation": "初唐四傑為王勃、楊炯、盧照鄰、駱賓王。"
+  },
+  {
+    "id": 11,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列何者不是「初唐四傑」之一？",
+    "options": ["王勃", "駱賓王", "王維", "盧照鄰"],
+    "answer": 2,
+    "explanation": "初唐四傑為王勃、楊炯、盧照鄰、駱賓王，王維為盛唐詩人。"
+  },
+  {
+    "id": 12,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "「初唐四傑」中，下列哪一位不在其中？",
+    "options": ["楊炯", "盧照鄰", "駱賓王", "杜甫"],
+    "answer": 3,
+    "explanation": "初唐四傑為王勃、楊炯、盧照鄰、駱賓王，杜甫為盛唐詩人。"
+  },
+  {
+    "id": 13,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "盛唐詩人中，被歸類為「浪漫派」的是誰？",
+    "options": ["李白", "王維", "杜甫", "高適"],
+    "answer": 0,
+    "explanation": "盛唐浪漫派代表為李白。"
+  },
+  {
+    "id": 14,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "盛唐詩人中，被歸類為「自然派」的是下列哪一組？",
+    "options": ["李白、杜甫", "王維、孟浩然", "高適、岑參", "白居易、元稹"],
+    "answer": 1,
+    "explanation": "盛唐自然派代表為王維、孟浩然。"
+  },
+  {
+    "id": 15,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "盛唐詩人中，被歸類為「社會派」的是誰？",
+    "options": ["李白", "王維", "杜甫", "岑參"],
+    "answer": 2,
+    "explanation": "盛唐社會派代表為杜甫。"
+  },
+  {
+    "id": 16,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "盛唐詩人中，被歸類為「邊塞派」的是下列哪一組？",
+    "options": ["王維、孟浩然", "李白、杜甫", "白居易、元稹", "高適、岑參、王昌齡、王之渙"],
+    "answer": 3,
+    "explanation": "盛唐邊塞派代表為高適、岑參、王昌齡、王之渙。"
+  },
+  {
+    "id": 17,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列何者是「盛唐」詩人？",
+    "options": ["李白", "元稹", "王勃", "杜牧"],
+    "answer": 0,
+    "explanation": "李白為盛唐詩人；元稹為中唐，王勃為初唐，杜牧為晚唐。"
+  },
+  {
+    "id": 18,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列何者是「盛唐」詩人？",
+    "options": ["韓愈", "杜甫", "王勃", "李商隱"],
+    "answer": 1,
+    "explanation": "杜甫為盛唐詩人；韓愈為中唐，王勃為初唐，李商隱為晚唐。"
+  },
+  {
+    "id": 19,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列何者是「盛唐」詩人？",
+    "options": ["王勃", "白居易", "王維", "杜牧"],
+    "answer": 2,
+    "explanation": "王維為盛唐詩人；王勃為初唐，白居易為中唐，杜牧為晚唐。"
+  },
+  {
+    "id": 20,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "中唐詩人中，被歸類為「自然派」的是下列哪一組？",
+    "options": ["白居易、元稹", "韓愈、孟郊", "柳宗元、劉長卿", "杜牧、李商隱"],
+    "answer": 2,
+    "explanation": "中唐自然派代表為柳宗元、劉長卿。"
+  },
+  {
+    "id": 21,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "中唐詩人中，被歸類為「社會派」的是下列哪一組？",
+    "options": ["柳宗元、劉長卿", "白居易、元稹、劉禹錫", "韓愈、孟郊、賈島、李賀", "杜牧、李商隱、溫庭筠"],
+    "answer": 1,
+    "explanation": "中唐社會派代表為白居易、元稹、劉禹錫。"
+  },
+  {
+    "id": 22,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "中唐詩人中，被歸類為「怪誕派」的是下列哪一組？",
+    "options": ["白居易、元稹", "柳宗元、劉長卿", "韓愈、孟郊、賈島、李賀", "杜牧、李商隱、溫庭筠"],
+    "answer": 2,
+    "explanation": "中唐怪誕派代表為韓愈、孟郊、賈島、李賀。"
+  },
+  {
+    "id": 23,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列何者是「中唐」詩人？",
+    "options": ["杜甫", "高適", "王維", "劉禹錫"],
+    "answer": 3,
+    "explanation": "劉禹錫為中唐詩人；杜甫、高適、王維皆為盛唐詩人。"
+  },
+  {
+    "id": 24,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列何者不是「中唐」詩人？",
+    "options": ["白居易", "盧照鄰", "元稹", "劉禹錫"],
+    "answer": 1,
+    "explanation": "盧照鄰為初唐四傑之一；白居易、元稹、劉禹錫皆為中唐詩人。"
+  },
+  {
+    "id": 25,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "晚唐詩人中，被歸類為「唯美派（綺情派）」的是下列哪一組？",
+    "options": ["杜牧、李商隱、溫庭筠", "白居易、元稹、劉禹錫", "韓愈、孟郊、賈島", "王維、孟浩然、高適"],
+    "answer": 0,
+    "explanation": "晚唐唯美派（綺情派）代表為杜牧、李商隱、溫庭筠。"
+  },
+  {
+    "id": 26,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列何者是「晚唐」詩人？",
+    "options": ["王勃", "白居易", "王維", "杜牧"],
+    "answer": 3,
+    "explanation": "杜牧為晚唐詩人；王勃為初唐，白居易為中唐，王維為盛唐。"
+  },
+  {
+    "id": 27,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列何者不是「晚唐」詩人？",
+    "options": ["杜牧", "李商隱", "溫庭筠", "李白"],
+    "answer": 3,
+    "explanation": "李白為盛唐詩人；杜牧、李商隱、溫庭筠皆為晚唐詩人。"
+  },
+  {
+    "id": 28,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列關於唐詩分期與代表詩人的配對，何者正確？",
+    "options": ["初唐—李白", "盛唐—王勃", "中唐—白居易", "晚唐—杜甫"],
+    "answer": 2,
+    "explanation": "白居易為中唐詩人；李白為盛唐，王勃為初唐，杜甫為盛唐。"
+  },
+  {
+    "id": 29,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列關於唐詩分期與派別的配對，何者錯誤？",
+    "options": ["盛唐—邊塞派：高適、岑參", "中唐—怪誕派：韓愈、孟郊", "晚唐—唯美派：杜牧、李商隱", "初唐—社會派：杜甫"],
+    "answer": 3,
+    "explanation": "杜甫為盛唐社會派詩人，非初唐。"
+  },
+  {
+    "id": 30,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列哪一位詩人不屬於「盛唐」時期？",
+    "options": ["李白", "王維", "岑參", "韓愈"],
+    "answer": 3,
+    "explanation": "韓愈為中唐詩人；李白、王維、岑參皆為盛唐詩人。"
+  },
+  {
+    "id": 1,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列何者是「浪漫派」詩人？",
+    "options": ["元稹", "李商隱", "杜牧", "李白"],
+    "answer": 3,
+    "explanation": "浪漫派代表詩人為李白，詩風豪放飄逸、自然率真。"
+  },
+  {
+    "id": 2,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列何者是「浪漫派」詩人？",
+    "options": ["王維", "孟浩然", "賀知章", "孟郊"],
+    "answer": 2,
+    "explanation": "賀知章為初唐浪漫派詩人，有「詩狂」之稱。"
+  },
+  {
+    "id": 3,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "「浪漫派」詩風的特色為何？",
+    "options": ["描寫戰爭與骨肉離散之苦", "運用豐富想像、奇幻傳說，詩風浪漫多情、豪放飄逸", "吟詠自然山水田園風光", "喜歡用特殊字來寫詩、爭奇鬥險"],
+    "answer": 1,
+    "explanation": "浪漫派運用豐富的想像、奇幻的傳說寫詩，詩風浪漫多情、豪放飄逸、自然率真。"
+  },
+  {
+    "id": 4,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列何者是「社會派」詩人？",
+    "options": ["杜甫", "王維", "李白", "孟郊"],
+    "answer": 0,
+    "explanation": "社會派代表詩人為杜甫，描寫戰爭、骨肉離散之苦難。"
+  },
+  {
+    "id": 5,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列何者是「社會派」詩人？",
+    "options": ["杜牧", "白居易", "賀知章", "韓愈"],
+    "answer": 1,
+    "explanation": "白居易為中唐社會派詩人。"
+  },
+  {
+    "id": 6,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列何者是「社會派」詩人？",
+    "options": ["李商隱", "賀知章", "王昌齡", "元稹"],
+    "answer": 3,
+    "explanation": "元稹為中唐社會派詩人。"
+  },
+  {
+    "id": 7,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列何者是「社會派」詩人？",
+    "options": ["李白", "杜牧", "劉禹錫", "王維"],
+    "answer": 2,
+    "explanation": "劉禹錫為中唐社會派詩人。"
+  },
+  {
+    "id": 8,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "「社會派」詩風的特色為何？",
+    "options": ["以抒寫男女戀情為主，追求詞藻華麗唯美", "描寫從軍生活、思鄉情懷和邊塞景物", "描寫戰爭、骨肉離散之苦難，流露悲天憫人的情懷", "吟詠自然的山水田園風光"],
+    "answer": 2,
+    "explanation": "社會派描寫戰爭、骨肉離散之苦難，流露悲天憫人的情懷。"
+  },
+  {
+    "id": 9,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列何者是「自然派」詩人？",
+    "options": ["劉禹錫", "杜牧", "王維", "王之渙"],
+    "answer": 2,
+    "explanation": "王維為盛唐自然派詩人，吟詠自然山水田園風光。"
+  },
+  {
+    "id": 10,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列何者是「自然派」詩人？",
+    "options": ["王勃", "孟浩然", "白居易", "李白"],
+    "answer": 1,
+    "explanation": "孟浩然為盛唐自然派詩人。"
+  },
+  {
+    "id": 11,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列何者是「自然派」詩人？",
+    "options": ["柳宗元", "岑參", "高適", "王昌齡"],
+    "answer": 0,
+    "explanation": "柳宗元為中唐自然派詩人。"
+  },
+  {
+    "id": 12,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "「自然派」詩風的特色為何？",
+    "options": ["描寫戰爭、骨肉離散之苦難", "運用豐富想像、奇幻傳說寫詩", "喜歡用特殊字來寫詩、爭奇鬥險", "吟詠自然的山水田園風光"],
+    "answer": 3,
+    "explanation": "自然派吟詠自然的山水田園風光。"
+  },
+  {
+    "id": 13,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列何者是「邊塞派」詩人？",
+    "options": ["岑參", "白居易", "溫庭筠", "劉長卿"],
+    "answer": 0,
+    "explanation": "岑參為盛唐邊塞派詩人，描寫從軍生活與邊塞景物。"
+  },
+  {
+    "id": 14,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列何者是「邊塞派」詩人？",
+    "options": ["王維", "王昌齡", "杜牧", "韓愈"],
+    "answer": 1,
+    "explanation": "王昌齡為盛唐邊塞派詩人。"
+  },
+  {
+    "id": 15,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列何者是「邊塞派」詩人？",
+    "options": ["李白", "白居易", "王之渙", "劉長卿"],
+    "answer": 2,
+    "explanation": "王之渙為盛唐邊塞派詩人。"
+  },
+  {
+    "id": 16,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列何者不是「邊塞派」詩人？",
+    "options": ["元稹", "王昌齡", "王之渙", "高適"],
+    "answer": 0,
+    "explanation": "元稹為中唐社會派詩人，非邊塞派。"
+  },
+  {
+    "id": 17,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "「邊塞派」詩風的特色為何？",
+    "options": ["以抒寫男女戀情為主", "描寫戰爭、骨肉離散之苦難", "吟詠自然的山水田園風光", "描寫從軍生活、思鄉情懷和邊塞景物"],
+    "answer": 3,
+    "explanation": "邊塞派描寫從軍生活、思鄉情懷和邊塞景物。"
+  },
+  {
+    "id": 18,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列何者是「怪誕派」詩人？",
+    "options": ["白居易", "岑參", "韓愈", "元稹"],
+    "answer": 2,
+    "explanation": "韓愈為中唐怪誕派詩人，喜歡用特殊字來寫詩、爭奇鬥險。"
+  },
+  {
+    "id": 19,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列何者是「怪誕派」詩人？",
+    "options": ["賈島", "王昌齡", "高適", "元稹"],
+    "answer": 0,
+    "explanation": "賈島為中唐怪誕派詩人。"
+  },
+  {
+    "id": 20,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列何者不是「怪誕派」詩人？",
+    "options": ["李商隱", "李賀", "韓愈", "孟郊"],
+    "answer": 0,
+    "explanation": "李商隱為晚唐唯美派詩人，非怪誕派。"
+  },
+  {
+    "id": 21,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "「怪誕派」詩風的特色為何？",
+    "options": ["運用豐富想像、奇幻傳說寫詩", "喜歡用特殊的字來寫詩、押韻，詩句爭奇鬥險", "吟詠自然的山水田園風光", "以抒寫男女戀情為主，追求詞藻華麗唯美"],
+    "answer": 1,
+    "explanation": "怪誕派喜歡用特殊的字來寫詩、押韻，詩句爭奇鬥險。"
+  },
+  {
+    "id": 22,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列何者是「唯美派」詩人？",
+    "options": ["孟郊", "岑參", "杜甫", "李商隱"],
+    "answer": 3,
+    "explanation": "李商隱為晚唐唯美派（綺情派）詩人。"
+  },
+  {
+    "id": 23,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列何者是「唯美派」詩人？",
+    "options": ["王昌齡", "杜牧", "高適", "元稹"],
+    "answer": 1,
+    "explanation": "杜牧為晚唐唯美派（綺情派）詩人。"
+  },
+  {
+    "id": 24,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列何者是「唯美派」詩人？",
+    "options": ["盧照鄰", "王之渙", "溫庭筠", "高適"],
+    "answer": 2,
+    "explanation": "溫庭筠為晚唐唯美派（綺情派）詩人。"
+  },
+  {
+    "id": 25,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "「唯美派（綺情派）」詩風的特色為何？",
+    "options": ["描寫從軍生活、思鄉情懷和邊塞景物", "描寫戰爭、骨肉離散之苦難", "以抒寫男女戀情為主，追求詞藻華麗唯美", "喜歡用特殊字來寫詩、爭奇鬥險"],
+    "answer": 2,
+    "explanation": "唯美派以抒寫男女戀情為主，追求詞藻華麗唯美。"
+  },
+  {
+    "id": 26,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "有「詩狂」之稱的是誰？",
+    "options": ["李賀", "李白", "李商隱", "賀知章"],
+    "answer": 3,
+    "explanation": "賀知章有「詩狂」之稱。"
+  },
+ {
+    "id": 27,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "有「詩史」之稱的是誰的詩？",
+    "options": ["王勃", "韓愈", "王維", "杜甫"],
+    "answer": 3,
+    "explanation": "杜甫的詩有「詩史」之稱。"
+  },
+  {
+    "id": 28,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "有「詩家夫子」之稱的是誰？",
+    "options": ["韓愈", "王昌齡", "高適", "岑參"],
+    "answer": 1,
+    "explanation": "王昌齡有「詩家夫子」之稱。"
+  },
+  {
+    "id": 29,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "有「詩豪」之稱的是誰？",
+    "options": ["岑參", "劉禹錫", "王維", "高適"],
+    "answer": 1,
+    "explanation": "劉禹錫有「詩豪」之稱。"
+  },
+  {
+    "id": 30,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "有「五言長城」之稱的是誰？",
+    "options": ["劉長卿", "李白", "王維", "白居易"],
+    "answer": 0,
+    "explanation": "劉長卿有「五言長城」之稱。"
+  },
+  {
+    "id": 1,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "唐詩除了「近體詩」之外，還有下列哪一個別稱？",
+    "options": ["今體詩", "古體詩", "現代詩", "新體詩"],
+    "answer": 0,
+    "explanation": "唐詩又稱近體詩、今體詩。"
+  },
+  {
+    "id": 2,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "中國四大韻文中，「漢賦」之後依序是哪三個？",
+    "options": ["唐詩、宋詞、元曲", "宋詞、唐詩、元曲", "唐詩、元曲、宋詞", "元曲、唐詩、宋詞"],
+    "answer": 0,
+    "explanation": "中國四大韻文為漢賦、唐詩、宋詞、元曲。"
+  },
+  {
+    "id": 3,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "唐詩的發展，下列敘述何者正確？",
+    "options": ["孕育於漢代，全盛於六朝", "孕育於六朝，全盛於唐朝", "孕育於唐朝，全盛於宋朝", "孕育於六朝，全盛於宋朝"],
+    "answer": 1,
+    "explanation": "唐詩孕育於六朝，全盛於唐朝。"
+  },
+  {
+    "id": 4,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「五言絕句」與「七言絕句」的字數差異為何？",
+    "options": ["相差4字", "相差8字", "相差12字", "相差16字"],
+    "answer": 1,
+    "explanation": "五言絕句20字，七言絕句28字，相差8字。"
+  },
+  {
+    "id": 5,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「五言律詩」與「七言律詩」的字數差異為何？",
+    "options": ["相差8字", "相差12字", "相差16字", "相差20字"],
+    "answer": 2,
+    "explanation": "五言律詩40字，七言律詩56字，相差16字。"
+  },
+  {
+    "id": 6,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "關於唐詩第一句的押韻規則，下列敘述何者正確？",
+    "options": ["第一句一定要押韻", "第一句一定不可押韻", "第一句可以押韻，也可以不押韻", "第一句只有律詩可押韻"],
+    "answer": 2,
+    "explanation": "唐詩第一句可以押韻，也可以不押韻。"
+  },
+  {
+    "id": 7,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "關於唐詩的押韻，下列敘述何者正確？",
+    "options": ["可以中途換韻", "必須一韻到底，不可換韻", "每兩句換一次韻", "只有絕句不可換韻"],
+    "answer": 1,
+    "explanation": "唐詩押韻必須一韻到底，不可換韻。"
+  },
+  {
+    "id": 8,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "律詩中，不對仗的兩聯是哪兩聯？",
+    "options": ["首聯、頷聯", "頷聯、頸聯", "首聯、尾聯", "頸聯、尾聯"],
+    "answer": 2,
+    "explanation": "律詩一聯（首聯）、四聯（尾聯）不對仗。"
+  },
+  {
+    "id": 9,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「對仗」的條件不包括下列哪一項？",
+    "options": ["上下兩句字數相同", "上下兩句詞性相同", "上下兩句平仄相反", "上下兩句必須同一韻部"],
+    "answer": 3,
+    "explanation": "對仗條件為字數相同、詞性相同、平仄相反，不要求同一韻部。"
+  },
+  {
+    "id": 10,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "國語注音中，「陰平」與「陽平」分別對應第幾聲？",
+    "options": ["1聲、2聲", "2聲、3聲", "3聲、4聲", "1聲、4聲"],
+    "answer": 0,
+    "explanation": "注音1聲為陰平，2聲為陽平。"
+  },
+  {
+    "id": 11,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "古音四聲中，「上聲」在國語注音中對應第幾聲？",
+    "options": ["1聲", "2聲", "3聲", "4聲"],
+    "answer": 2,
+    "explanation": "古音上聲對應國語注音3聲（上聲）。"
+  },
+  {
+    "id": 12,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "古音四聲中，「去聲」在國語注音中對應第幾聲？",
+    "options": ["1聲", "2聲", "3聲", "4聲"],
+    "answer": 3,
+    "explanation": "古音去聲對應國語注音4聲（去聲）。"
+  },
+  {
+    "id": 13,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "下列各字何者屬於「入聲」字？",
+    "options": ["春", "紅", "山", "綠"],
+    "answer": 3,
+    "explanation": "「綠」注音為4聲，且用閩南語讀來短促，屬入聲字。"
+  },
+  {
+    "id": 14,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "下列各字何者屬於「平聲」字？",
+    "options": ["夏", "綠", "海", "春"],
+    "answer": 3,
+    "explanation": "「春」注音為1聲，屬平聲；夏、綠、海皆為仄聲。"
+  },
+  {
+    "id": 15,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "唐詩分期中，「初唐」的代表詩人「初唐四傑」，不包括下列哪一位？",
+    "options": ["王勃", "楊炯", "盧照鄰", "陳子昂"],
+    "answer": 3,
+    "explanation": "初唐四傑為王勃、楊炯、盧照鄰、駱賓王，陳子昂不在其中。"
+  },
+  {
+    "id": 16,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "盛唐「邊塞派」詩人中，下列哪一位不在其中？",
+    "options": ["高適", "岑參", "王昌齡", "孟浩然"],
+    "answer": 3,
+    "explanation": "孟浩然為盛唐自然派詩人，非邊塞派。"
+  },
+  {
+    "id": 17,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "中唐「社會派」詩人中，下列哪一位不在其中？",
+    "options": ["白居易", "元稹", "劉禹錫", "柳宗元"],
+    "answer": 3,
+    "explanation": "柳宗元為中唐自然派詩人，非社會派。"
+  },
+  {
+    "id": 18,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "中唐「怪誕派」詩人中，下列哪一位不在其中？",
+    "options": ["韓愈", "孟郊", "賈島", "劉長卿"],
+    "answer": 3,
+    "explanation": "劉長卿為中唐自然派詩人，非怪誕派。"
+  },
+  {
+    "id": 19,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "晚唐「唯美派（綺情派）」詩人中，下列哪一位不在其中？",
+    "options": ["杜牧", "李商隱", "溫庭筠", "劉禹錫"],
+    "answer": 3,
+    "explanation": "劉禹錫為中唐社會派詩人，非晚唐唯美派。"
+  },
+  {
+    "id": 20,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「浪漫派」詩風興盛於哪兩個時期？",
+    "options": ["初唐、盛唐", "盛唐、中唐", "中唐、晚唐", "初唐、晚唐"],
+    "answer": 0,
+    "explanation": "浪漫派代表人物賀知章為初唐，李白為盛唐。"
+  },
+  {
+    "id": 21,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「社會派」詩風興盛於哪兩個時期？",
+    "options": ["初唐、盛唐", "盛唐、中唐", "中唐、晚唐", "初唐、晚唐"],
+    "answer": 1,
+    "explanation": "社會派代表人物杜甫為盛唐，白居易、元稹、劉禹錫為中唐。"
+  },
+  {
+    "id": 22,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「自然派」詩風興盛於哪兩個時期？",
+    "options": ["初唐、盛唐", "盛唐、中唐", "中唐、晚唐", "初唐、晚唐"],
+    "answer": 1,
+    "explanation": "自然派代表人物王維、孟浩然為盛唐，柳宗元、劉長卿為中唐。"
+  },
+  {
+    "id": 23,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「邊塞派」詩風興盛於哪一個時期？",
+    "options": ["初唐", "盛唐", "中唐", "晚唐"],
+    "answer": 1,
+    "explanation": "邊塞派代表詩人岑參、高適、王昌齡、王之渙皆為盛唐詩人。"
+  },
+  {
+    "id": 24,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「怪誕派」詩風興盛於哪一個時期？",
+    "options": ["初唐", "盛唐", "中唐", "晚唐"],
+    "answer": 2,
+    "explanation": "怪誕派代表詩人韓愈、孟郊、賈島、李賀皆為中唐詩人。"
+  },
+  {
+    "id": 25,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「唯美派（綺情派）」詩風興盛於哪一個時期？",
+    "options": ["初唐", "盛唐", "中唐", "晚唐"],
+    "answer": 3,
+    "explanation": "唯美派代表詩人李商隱、杜牧、溫庭筠皆為晚唐詩人。"
+  },
+  {
+    "id": 26,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "下列關於詩人別稱的配對，何者錯誤？",
+    "options": ["李白—詩仙", "杜甫—詩聖", "王維—詩佛", "李賀—詩豪"],
+    "answer": 3,
+    "explanation": "李賀有「詩鬼」之稱，劉禹錫才有「詩豪」之稱。"
+  },
+  {
+    "id": 27,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "下列關於詩人別稱的配對，何者正確？",
+    "options": ["賀知章—詩鬼", "白居易—詩魔", "劉長卿—詩俠", "王昌齡—五言長城"],
+    "answer": 1,
+    "explanation": "白居易有「詩魔」之稱；賀知章為詩狂，劉長卿為五言長城，王昌齡為詩家夫子。"
+  },
+  {
+    "id": 28,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "「詩鬼」是指哪位詩人？",
+    "options": ["李賀", "李白", "李商隱", "劉禹錫"],
+    "answer": 0,
+    "explanation": "李賀有「詩鬼」之稱。"
+  },
+  {
+    "id": 29,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "下列哪一位詩人同時有「詩仙」與「詩俠」兩個別稱？",
+    "options": ["杜甫", "李白", "王維", "賀知章"],
+    "answer": 1,
+    "explanation": "李白有「詩仙」與「詩俠」之稱。"
+  },
+  {
+    "id": 30,
+    "unit": 4,
+    "category": "vocabulary",
+    "question": "關於唐詩格律的綜合敘述，下列何者正確？",
+    "options": ["絕句一定不對仗", "律詩首聯一定要對仗", "絕句第三句不可押韻", "律詩第7句可以押韻"],
+    "answer": 2,
+    "explanation": "絕句第三句絕對不可押韻；絕句可對仗也可不對仗；律詩首聯不對仗；律詩第7句不可押韻。"
+  }
+]
